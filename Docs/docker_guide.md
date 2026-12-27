@@ -234,7 +234,69 @@ docker compose -f docker/docker-compose.yml down
 ```
  
 `down -v` also deletes the volume, so the data is lost.
- 
+
+## Publish The Docker Image
+
+Until now, the image exists only on our machine. A server or a teammate can't use it. So we push it to a **registry**, which is a store for images. It is like GitHub, but for images instead of code. We use **Docker Hub**, the default registry of Docker.
+
+### Image Naming
+
+The name of an image tells Docker where to push it:
+
+```
+[HOST[:PORT]/]NAMESPACE/REPOSITORY[:TAG]
+
+docker.io / <username> / petclinic : 1.0.0
+  host       namespace   repository   tag
+```
+
+| Part | Meaning | If we don't write it |
+|---|---|---|
+| Host | The registry | `docker.io` (Docker Hub) |
+| Namespace | A user or organization | `library` (official images) |
+| Repository | The image name | Required |
+| Tag | The version | `latest` |
+
+So `<username>/petclinic:1.0.0` is enough, we don't need to write `docker.io`.
+
+**Why not use `latest`?** It is only a name. It doesn't tell us which version is running, and it can change at any time, so rollback is hard.
+
+| Tag | Example | Good for |
+|---|---|---|
+| Version | `1.0.0` | Releases |
+| Git commit | `2054019` | Knowing exactly which code is inside |
+| `latest` | `latest` | Quick tests only |
+
+### Image Push into Registries
+
+**1. Create an access token** in Docker Hub account settings. It works in place of the password, and we can delete it at any time.
+
+**2. Log in.** When it asks for a password, paste the token:
+
+```bash
+docker login -u <username>
+```
+
+**3. Tag** the image. This doesn't copy it, it adds another name to it:
+
+```bash
+docker tag petclinic:prod <username>/petclinic:1.0.0
+```
+
+**4. Push:**
+
+```bash
+docker push <username>/petclinic:1.0.0
+```
+
+**5. Check** by pulling it:
+
+```bash
+docker pull <username>/petclinic:1.0.0
+```
+
+We can create the repository first in Docker Hub and choose **Public** or **Private**. A private repository doesn't appear in search.
+
 
 ## Reference
 - [Docker: Multi-stage builds](https://docs.docker.com/build/building/multi-stage/)
