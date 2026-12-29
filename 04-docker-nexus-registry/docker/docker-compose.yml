@@ -1,9 +1,6 @@
 services:
   petclinic:
-    build:
-      context: ../app
-      dockerfile: ../docker/Dockerfile
-      target: production
+    image: localhost:8081/frog-tech-petclinic/petclinic:v1.1.0
     env_file: ../app/.env
     networks:
       - petclinic-network
