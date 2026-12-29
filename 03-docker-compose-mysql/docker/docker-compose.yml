@@ -1,10 +1,10 @@
 services:
   petclinic:
     build:
-      context: ../app
-      dockerfile: ../docker/Dockerfile
+      context: ../../app
+      dockerfile: ../03-docker-compose-mysql/docker/Dockerfile
       target: production
-    env_file: ../app/.env
+    env_file: ../../app/.env
     networks:
       - petclinic-network
     ports:
@@ -15,7 +15,7 @@ services:
 
   mysql:
     image: mysql:9.7
-    env_file: ../app/.env
+    env_file: ../../app/.env
     networks:
       - petclinic-network
     healthcheck:

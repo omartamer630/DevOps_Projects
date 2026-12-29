@@ -76,8 +76,8 @@ We wrote only `CMD ["app.jar"]`, because the image already has `java -jar` as it
 We choose which stage to build with `--target`. If we don't write it, Docker builds the last stage (`production`):
 
 ```bash
-docker build -f docker/Dockerfile --target testing -t petclinic:test app/
-docker build -f docker/Dockerfile -t petclinic:prod app/
+docker build -f docker/Dockerfile --target testing -t petclinic:test ../app
+docker build -f docker/Dockerfile -t petclinic:prod ../app
 ```
 
 Using multi-stage doesn't mean we build all stages. Docker builds only the specified target and the stages it depends on. For example, `production` depends on `build`, so Docker builds `build` and `production` only.

@@ -14,8 +14,8 @@ You need Git and Docker.
 
 ```bash
 cd 02-docker-multistage
-docker build -f docker/Dockerfile --target testing -t petclinic:test app/
-docker build -f docker/Dockerfile -t petclinic:prod app/
+docker build -f docker/Dockerfile --target testing -t petclinic:test ../app
+docker build -f docker/Dockerfile -t petclinic:prod ../app
 docker run -d --name petclinic -p 8080:8080 petclinic:prod
 ```
 
@@ -24,7 +24,7 @@ Open http://localhost:8080
 To stop and remove: `docker rm -f petclinic`
 
 ## Structure
-- `app/`: application source
+- `../app/`: shared application source (at repo root)
 - `docker/`: multi-stage Dockerfile and `.dockerignore`
 - `Docs/`: detailed explanations and real size/trade-off comparisons
 - `drawing/`: diagrams

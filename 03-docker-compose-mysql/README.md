@@ -18,7 +18,7 @@ You need Git and Docker with the Compose plugin.
 ```bash
 git clone https://github.com/omartamer630/DevOps_Projects.git
 cd DevOps_Projects/03-docker-compose-mysql
-cp app/.env.example app/.env   # set your passwords
+cp ../app/.env.example ../app/.env   # set your passwords
 docker compose -f docker/docker-compose.yml up -d --build
 ```
 
@@ -27,7 +27,7 @@ Open http://localhost:8080
 To stop: `docker compose -f docker/docker-compose.yml down` (`-v` also deletes the data)
 
 ## Structure
-- `app/`: application source
+- `../app/`: shared application source (at repo root)
 - `docker/`: multi-stage Dockerfile and Compose file
 - `Docs/`: detailed explanations
 - `drawing/`: diagrams

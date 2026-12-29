@@ -30,7 +30,7 @@ After refactoring, running, and pushing the image, test and verify the improveme
 
 Use Docker (with BuildKit) to deliver the setup and consider the below requirements specifications:
 
-1. Keep the `Dockerfile` and `.dockerignore` inside `docker/` and use `app/` as the build context.
+1. Keep the `Dockerfile` inside `docker/` and use `../app` (the shared `app/` directory at the repo root) as the build context.
 2. Never hardcode Docker Hub tokens or credentials in files or Git history.
 3. Clean up stopped containers, unused images/cache, and any temporary Docker Hub token once verification is complete.
 <br><br>

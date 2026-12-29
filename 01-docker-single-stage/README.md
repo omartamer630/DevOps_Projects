@@ -14,7 +14,7 @@ You need Git and Docker.
 
 ```bash
 cd 01-docker-single-stage
-docker build -f docker/Dockerfile -t petclinic:0.1.0 app/
+docker build -f docker/Dockerfile -t petclinic:0.1.0 ../app
 docker run -d --name petclinic -p 8080:8080 petclinic:0.1.0
 ```
 
@@ -23,7 +23,7 @@ Open http://localhost:8080
 To stop and remove: `docker rm -f petclinic`
 
 ## Structure
-- `app/`: application source
+- `../app/`: shared application source (at repo root)
 - `docker/`: single-stage Dockerfile
 - `Docs/`: notes and explanations
 - `drawing/`: diagrams

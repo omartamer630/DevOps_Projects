@@ -28,7 +28,7 @@ After building and running the container, test and inspect the result as follows
 
 Use Docker (with BuildKit) to deliver the setup and consider the below requirements specifications:
 
-1. Keep the `Dockerfile` inside `docker/` and use `app/` as the Docker build context.
+1. Keep the `Dockerfile` inside `docker/` and use `../app` (the shared `app/` directory at the repo root) as the Docker build context.
 2. Add a `.dockerignore` file to keep local build outputs _i.e. `target/`_ and Git metadata out of the Docker build context.
 3. Clean up stopped containers and unused build cache once verification is complete.
 <br><br>

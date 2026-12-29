@@ -11,7 +11,7 @@ Migrating the Spring PetClinic + MySQL 9.7 Compose stack off public Docker Hub t
 - Tested access control, tag immutability & rollback, pull speed & layer reuse vs. Docker Hub, local-only deploys, and registry persistence
 
 ## Structure
-- `app/`: application source
+- `../app/`: shared application source (at repo root)
 - `docker/`: multi-stage Dockerfile and Compose file
 - `Docs/`: notes and explanations
 - `drawing/`: architecture diagram

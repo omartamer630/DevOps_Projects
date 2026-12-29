@@ -19,10 +19,10 @@ We describe both services (`petclinic` and `mysql`), the network, and the persis
 services:
   petclinic:
     build:
-      context: ../app
-      dockerfile: ../docker/Dockerfile
+      context: ../../app
+      dockerfile: ../03-docker-compose-mysql/docker/Dockerfile
       target: production
-    env_file: ../app/.env
+    env_file: ../../app/.env
     networks:
       - petclinic-network
     ports:
@@ -33,7 +33,7 @@ services:
 
   mysql:
     image: mysql:9.7
-    env_file: ../app/.env
+    env_file: ../../app/.env
     networks:
       - petclinic-network
     healthcheck:
@@ -54,8 +54,8 @@ volumes:
 
 ### The `petclinic` service
 
-- `build`: builds the image from our multi-stage Dockerfile (`target: production` or `testing`). `context: ../app` is relative to the compose file, and `dockerfile` is relative to the context.
-- `env_file`: passes the variables in `app/.env` into the container.
+- `build`: builds the image from our multi-stage Dockerfile (`target: production` or `testing`). `context: ../../app` is relative to the compose file, and `dockerfile` is relative to the context.
+- `env_file`: passes the variables in `../../app/.env` (the shared `app/.env` at the repo root) into the container.
 - `ports`: publishes port `8080`, so we can open `http://localhost:8080`.
 - `depends_on` with `service_healthy`: the app doesn't start until MySQL is healthy.
 

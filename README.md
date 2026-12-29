@@ -14,12 +14,13 @@ My DevOps learning journey. I learn by building projects, and I document what I 
 ## How each project is organized
 
 ```text
-projectName/
-├── app/        # application source
-├── docker/     # Dockerfile and Compose file
-├── Docs/       # what I learned, explained step by step
-├── drawing/    # architecture diagrams
-└── lab/        # hands-on lab task
+DevOps_Projects/
+├── app/            # shared application source
+└── projectName/
+    ├── docker/     # Dockerfile and Compose file
+    ├── Docs/       # what I learned, explained step by step
+    ├── drawing/    # architecture diagrams
+    └── lab/        # hands-on lab task
 ```
 
 Folders depend on the project. A project may add others, such as CI/CD, Kubernetes or Terraform.
