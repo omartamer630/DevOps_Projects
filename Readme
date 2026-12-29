@@ -6,16 +6,18 @@ My DevOps learning journey. I learn by building projects, and I document what I 
 
 | # | Project | What I learned | Tools | Docs |
 |---|---|---|---|---|
-| 1 | [PetClinic](project1/) | Multi-stage builds, Distroless, container networking, volumes, publishing images | Docker, Compose, MySQL | [Docker guide](project1/Docs/docker_guide.md) |
+| 1 | [PetClinic](projectOne/) | Multi-stage builds, Distroless, container networking, volumes, publishing images | Docker, Compose, MySQL | [Docker guide](projectOne/Docs/docker_guide.md) |
+| 2 | [PetClinic + Nexus](projectTwo/) | Self-hosted Docker registry, Docker hosted repository, local image push/pull | Docker, Compose, MySQL, Nexus | [Lab task](projectTwo/lab/TASK.md) |
 
 ## How each project is organized
 
 ```text
-projectN/
+projectName/
 ├── app/        # application source
 ├── docker/     # Dockerfile and Compose file
 ├── Docs/       # what I learned, explained step by step
-└── drawing/    # architecture diagrams
+├── drawing/    # architecture diagrams
+└── lab/        # hands-on lab task
 ```
 
 Folders depend on the project. A project may add others, such as CI/CD, Kubernetes or Terraform.
