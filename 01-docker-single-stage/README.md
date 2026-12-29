@@ -14,7 +14,7 @@ You need Git and Docker.
 
 ```bash
 cd 01-docker-single-stage
-docker build -f docker/Dockerfile -t petclinic:0.1.0 ../app
+docker build -f docker/Dockerfile -t petclinic:0.1.0 ../../app
 docker run -d --name petclinic -p 8080:8080 petclinic:0.1.0
 ```
 
