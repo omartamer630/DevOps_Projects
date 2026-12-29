@@ -48,7 +48,7 @@ We also keep a `.dockerignore` file (at `../app/.dockerignore`) to exclude local
 Run these commands from `01-docker-single-stage/`:
 
 ```bash
-docker build -f docker/Dockerfile -t petclinic:0.1.0 ../app
+docker build -f docker/Dockerfile -t petclinic:0.1.0 ../../app
 docker run -d --name petclinic -p 8080:8080 petclinic:0.1.0
 ```
 
