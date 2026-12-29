@@ -1,0 +1,32 @@
+# DevOps Projects
+
+My DevOps learning journey. I learn by building projects, and I document what I learn along the way: the concepts, the decisions, and why I made them.
+
+## Projects
+
+| # | Project | What I learned | Tools | Docs |
+|---|---|---|---|---|
+| 1 | [PetClinic](project1/) | Multi-stage builds, Distroless, container networking, volumes, publishing images | Docker, Compose, MySQL | [Docker guide](project1/Docs/docker_guide.md) |
+
+## How each project is organized
+
+```text
+projectN/
+├── app/        # application source
+├── docker/     # Dockerfile and Compose file
+├── Docs/       # what I learned, explained step by step
+└── drawing/    # architecture diagrams
+```
+
+Folders depend on the project. A project may add others, such as CI/CD, Kubernetes or Terraform.
+
+## How I document
+
+- Start with the problem, then the tool that solves it
+- Explain the commands and configuration I used
+- Note the trade-offs
+- List references
+
+## Note
+
+Some applications are open-source projects that I use for practice. Each project keeps the original license and credits. My work is the DevOps layer.
