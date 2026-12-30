@@ -1,6 +1,9 @@
 services:
   petclinic:
-    image: localhost:8081/frog-tech-petclinic/petclinic:v1.1.0
+    build:
+      context: ../../app
+      dockerfile: ../03-docker-compose-mysql/docker/Dockerfile
+      target: production
     env_file: ../../app/.env
     networks:
       - petclinic-network

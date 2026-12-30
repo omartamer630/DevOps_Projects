@@ -38,7 +38,7 @@ To stop: `docker compose -f docker/docker-compose.yml down` (`-v` also deletes t
 - [Run guide](Docs/Petclinic_run_guide.md)
 
 ## Next steps
-- Migrate image publishing and Compose pulls to a self-hosted local Nexus registry in [04-docker-nexus-registry](../04-docker-nexus-registry/)
+- Migrate image publishing and Compose pulls to a self-hosted local Nexus registry in [docker-nexus-registry](../future-labs/docker-nexus-registry/)
 - Image scanning with Trivy
 
 ## Credits

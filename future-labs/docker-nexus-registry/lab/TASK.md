@@ -8,7 +8,7 @@
 
 ForgTech company wants to test your ability to deliver a clean, self-hosted container registry workflow by building on top of your previous deployment. This will help you build a good reputation.
 
-Continuing from the [Week Three lab](../../03-docker-compose-mysql/lab/TASK.md), the ForgTech Platform team has reviewed the containerized **Spring PetClinic** + **MySQL 9.7** Compose stack and decided to stop pushing proprietary application images to public Docker Hub. Before moving fully off Docker Hub, they want to host a local **Sonatype Nexus Repository** registry and test the real advantages of a local registry _i.e. privacy & access control, tag immutability, faster local pulls, layer reuse, and deploying without relying on an external registry._
+Continuing from the [Week Three lab](../../../03-docker-compose-mysql/lab/TASK.md), the ForgTech Platform team has reviewed the containerized **Spring PetClinic** + **MySQL 9.7** Compose stack and decided to stop pushing proprietary application images to public Docker Hub. Before moving fully off Docker Hub, they want to host a local **Sonatype Nexus Repository** registry and test the real advantages of a local registry _i.e. privacy & access control, tag immutability, faster local pulls, layer reuse, and deploying without relying on an external registry._
 
 Therefore, you are requested to deploy a local Nexus Docker registry, migrate the Spring PetClinic image and Compose workflow to it, and verify its advantages with the following requirement specifications:
 
@@ -50,7 +50,7 @@ Use Docker and Docker Compose to deliver the setup and consider the below requir
 
 ### **References:**
 
-- [Previous lab - Week Three Docker Compose & Persistent MySQL](../../03-docker-compose-mysql/lab/TASK.md)
+- [Previous lab - Week Three Docker Compose & Persistent MySQL](../../../03-docker-compose-mysql/lab/TASK.md)
 - [Sonatype Nexus: Private Registry for Docker](https://help.sonatype.com/en/private-registry-for-docker.html)
 - [Sonatype Nexus: Docker Registry Overview](https://help.sonatype.com/en/docker-registry.html)
 - [Sonatype Nexus: Repository Management & Deployment Policy](https://help.sonatype.com/en/repository-management.html)
